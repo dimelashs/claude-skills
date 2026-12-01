@@ -1,0 +1,21 @@
+{
+  "name": "cli-anything",
+  "description": "Build stateful, agent-native CLI harnesses for any GUI application or repository with the CLI-Anything 7-phase methodology. Bundles upstream HARNESS.md, 8 topic guides, a stdlib SKILL.md generator, and a /cs:cli-anything command. Derived from HKUDS/CLI-Anything (Apache-2.0). Use when the user asks to make software agent-ready or generate a CLI for an application.",
+  "version": "2.10.3",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/cli-anything",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "Apache-2.0",
+  "skills": [
+    "./skills/cli-anything"
+  ],
+  "attribution": {
+    "derived_from": "https://github.com/HKUDS/CLI-Anything/tree/main/cli-anything-plugin",
+    "original_author": "HKUDS and CLI-Anything contributors",
+    "original_license": "Apache-2.0",
+    "derivation_note": "Upstream HARNESS.md, guides, skill_generator.py, repl_skin.py and SKILL.md template bundled unmodified at commit 34f5195. Added a SKILL.md wrapper and a /cs:cli-anything command."
+  }
+}

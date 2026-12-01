@@ -1,0 +1,10 @@
+CLI-Anything methodology material bundled in this plugin
+(skills/cli-anything/references/, scripts/skill_generator.py,
+assets/repl_skin.py, assets/SKILL.md.template)
+is copied unmodified from https://github.com/HKUDS/CLI-Anything
+(directory cli-anything-plugin, commit 34f519533bc175d2fe287ab8316b0dd99bb9cc43)
+and is licensed under the Apache License, Version 2.0. See LICENSE.
+
+SKILL.md, the slash command, and plugin metadata in this directory
+were written for the claude-skills repository as a wrapper around
+that material.
