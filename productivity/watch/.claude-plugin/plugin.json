@@ -1,0 +1,19 @@
+{
+  "name": "watch",
+  "description": "Give an agent video evidence. Downloads a video (URL or local path) with yt-dlp, extracts auto-scaled timestamped frames with ffmpeg, pulls the transcript from native captions with optional local WhisperX or Groq/OpenAI fallback, and optionally lets Gemini watch the full video. Use when the user shares a video link or file and asks what is in it, or says 'watch this video'.",
+  "version": "0.3.2",
+  "author": {
+    "name": "Bradley Bonanno",
+    "url": "https://github.com/bradautomates"
+  },
+  "homepage": "https://github.com/bradautomates/claude-video",
+  "repository": "https://github.com/bradautomates/claude-video",
+  "license": "MIT",
+  "skills": ["./skills/watch"],
+  "attribution": {
+    "upstream": "https://github.com/bradautomates/claude-video",
+    "author": "Bradley Bonanno",
+    "license": "MIT (see LICENSE)",
+    "note": "Vendored unmodified from upstream skills/watch at v0.3.2. Upstream hooks, tests and release tooling are not included."
+  }
+}
