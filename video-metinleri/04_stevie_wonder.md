@@ -1,7 +1,8 @@
 # Video 4. Stevie Wonder gerçekten görebiliyor mu
 
-Format: YouTube, kameraya konuşma. Hedef süre 12 ile 14 dakika.
+Format: YouTube, kameraya konuşma. Hedef süre 10 ile 12 dakika.
 Ses profili (voice-dna) olmadığı için ses kontrolü yapılmadı (voice unverified).
+Üslup Referans_Uslup_Talimati.md'ye göre sohbet diliyle yeniden yazıldı (sürüm 2). Akademik künyeler konuşmadan çıkarılıp [EKRAN] alt yazısına ve kaynakçaya taşındı.
 
 ## Başlık önerileri
 
@@ -11,125 +12,154 @@ Ses profili (voice-dna) olmadığı için ses kontrolü yapılmadı (voice unver
 
 ## Metin
 
-### Kanca (00:00)
+Not. Köşeli [EKRAN ...] satırları konuşulmaz. Kaynağın adı o sırada ekranda kısa bir alt yazı olarak görünür ve tam künyesi açıklamadaki kaynakçadadır.
+
+### Açılış (00:00)
 
 [GÖRSEL Chicago United Center dış çekim, ardından piyano başında Stevie Wonder fotoğrafı]
 
-21 Kasım 2026'da, Chicago'daki United Center'da, 76 yaşındaki Stevie Wonder piyanonun başından seyircilere bir teklif yaptı.
+Selamlar. Geçen ay Chicago'da 76 yaşındaki Stevie Wonder, piyanonun başından seyircilere bir teklif yaptı.
 Görebildiğine ya da araba kullanabildiğine gerçekten inananları kendisiyle arabaya binmeye davet etti.
-Bu şaka, onlarca yıldır dönen bir dedikoduya verilmiş bir cevaptı. O dedikodunun arkasındaki gerçek hayat, dedikodunun kendisinden çok daha fazla şey anlatıyor.
+[EKRAN TMZ; Music Times, Kasım 2026]
 
-### Bölüm 1. Dedikodu ve videodaki iddia (00:45)
+Bu şaka onlarca yıldır dönen bir dedikoduya verilmiş bir cevaptı. Instagram'da da tam bu dedikoduyu çürüten bir video izledim ve videonun sonucuna katılıyorum.
+Bu videoda önce dedikodunun nereden beslendiğine bakacağım. Sonra Stevie'nin gözüne, çocukluğuna, neredeyse ölümle biten bir kazaya ve kazadan sonraki yıllara geçeceğim.
+Bence dedikodunun arkasındaki gerçek hayat, dedikodunun kendisinden çok daha ilginç.
 
-Instagram'da Stevie Wonder'ın aslında görebildiği teorisini çürüten bir video izledim. Videonun sonucuna katılıyorum.
-Teori aşağı yukarı şöyle. Stevie sahnede çok rahat hareket ediyor, basketbol maçlarında saha kenarında oturuyor, düşen bir mikrofonu yakalar gibi görünüyor. Bu yüzden belki de görüyordur.
+### Dedikodu nereden geliyor (00:40)
+
+Teori aşağı yukarı şöyle. Stevie sahnede çok rahat hareket ediyor, maçlarda saha kenarında oturuyor, düşen bir mikrofonu yakalar gibi görünüyor. O yüzden belki de görüyordur.
 
 Teorinin büyük kısmı ünlülerin anlattığı fıkralardan besleniyor.
-Shaquille O'Neal 2019'da Inside the NBA programında Stevie'yle Los Angeles'ta aynı binada oturduklarını, Stevie'nin asansöre tek başına binip doğru düğmeye bastığını anlattı. Bunu şaka olarak anlattı.
-Lionel Richie de 2019'da The Kelly Clarkson Show'da, Stevie'nin ona yeni bir şarkı dinletmek için arabaya bindirdiğini, sürücü koltuğuna geçip arabayı garaj yolunda geri geri sürdüğünü anlattı. O da gülerek anlattı.
-Teoriyi savunanların en çok paylaştığı görüntü ise 2010'da Beyaz Saray'da çekilen, Stevie'nin düşen bir mikrofona uzanır gibi göründüğü kısa bir an.
+Shaquille O'Neal bir televizyon programında, Stevie'yle aynı binada oturduklarını ve Stevie'nin asansöre tek başına binip doğru düğmeye bastığını anlattı. Bunu şaka olarak anlattı.
+Lionel Richie de bir talk şovda, Stevie'nin ona yeni bir şarkı dinletmek için arabaya bindirdiğini ve sürücü koltuğuna geçip arabayı garaj yolunda geri geri sürdüğünü anlattı. O da gülerek anlattı.
+[EKRAN Sports Illustrated, 2019; Complex]
+Teoriyi savunanların en çok paylaştığı görüntü ise Beyaz Saray'da çekilmiş kısa bir an. Stevie'nin düşen bir mikrofona uzanır gibi göründüğü bir an.
 
 Bu anekdotların hiçbiri tıbbi bir kayıt değil.
-Öbür tarafta ise doğumundan beri belgelenmiş bir göz hastalığı ve Stevie'nin kendi açıklamaları var. Oradan başlayalım.
+Öbür tarafta ise doğumundan beri belgelenmiş bir göz hastalığı ve Stevie'nin kendi açıklamaları var. Oradan başlayayım.
 
-### Bölüm 2. Doğum ve göz (02:15)
+### Doğum ve göz (01:45)
 
-Stevie Wonder, 13 Mayıs 1950'de Michigan'ın Saginaw şehrinde Stevland Hardaway Judkins adıyla doğdu. Daha sonra Stevland Morris adını aldı.
-Yaklaşık altı hafta erken doğdu.
-Erken doğan bebeklerde görülen bir hastalık olan prematüre retinopatisi, kısaca ROP, onun görme yetisini aldı.
+Stevie Wonder 1950'de Michigan'ın Saginaw şehrinde doğdu. Asıl adı Stevland. Yaklaşık altı hafta erken doğmuş.
+Erken doğan bebeklerde görülen bir göz hastalığı, kısaca ROP denen prematüre retinopatisi, onun görme yetisini aldı.
+Yani Stevie doğumundan kısa süre sonra görme yetisini kaybetti.
 
-ABD Ulusal Göz Enstitüsü bu hastalığı şöyle tarif ediyor. Erken doğan bebeklerde retinada anormal kan damarları büyüyor.
-Risk özellikle 30 haftadan önce ya da yaklaşık 1,4 kilogramın altında doğan bebeklerde yüksek. Bebeğe fazla oksijen verilmesi de risk etkenleri arasında sayılıyor.
-Hastalığın en ileri iki evresinde retina kısmen ya da tamamen yerinden ayrılıyor ve ameliyata rağmen görme kaybı ya da körlük gelişebiliyor.
+Bu hastalıkta erken doğan bebeğin retinasında anormal kan damarları büyüyor.
+Risk özellikle çok erken ve çok düşük kiloyla doğan bebeklerde yüksek. Bebeğe fazla oksijen verilmesi de risk etkenleri arasında sayılıyor.
+Hastalığın en ileri evrelerinde retina yerinden ayrılıyor ve ameliyata rağmen körlük gelişebiliyor.
+[EKRAN ABD Ulusal Göz Enstitüsü]
 
 Stevie'nin hikâyesinde kuvözdeki oksijen sık sık anılıyor.
-Kaynaklar bu konuda ayrışıyor. Biography.com aşırı oksijenin hastalığı ağırlaştırdığını yazıyor. Bazı kaynaklar oksijenin asıl neden olmadığını söylüyor.
-Onun tıbbi kaydını gören bir kaynak bulamadım. Bu yüzden kesin nedeni söyleyemiyorum.
+Kaynaklar burada ayrışıyor. Bazıları fazla oksijenin hastalığı ağırlaştırdığını yazıyor, bazıları asıl nedenin oksijen olmadığını söylüyor.
+Onun tıbbi kaydını gören bir kaynak bulamadım, o yüzden kesin nedeni söyleyemiyorum.
+[EKRAN Biography.com]
 
 Stevie de bunu kendi ağzından defalarca anlattı.
-Temmuz 2025'te Galler'in Cardiff şehrindeki bir konserinde, MusicRadar ve AOL'ün aktardığına göre, doğumundan kısa süre sonra kör olduğunu ve izleyicilerin de gerçeği bildiğini söyledi.
+Geçen yaz Galler'deki bir konserinde doğumundan kısa süre sonra kör olduğunu ve seyircilerin de gerçeği bildiğini söyledi.
+[EKRAN MusicRadar; AOL, Temmuz 2025]
 
-### Bölüm 3. On bir yaşında bir sözleşme (04:15)
+### On bir yaşında bir sözleşme (02:55)
 
 Stevie çok küçük yaşta piyano, mızıka ve davul çalmaya başladı.
-1961'de, on bir yaşındayken, The Miracles grubundan Ronnie White'a şarkı söyledi. White onu Motown'daki bir seçmeye götürdü.
-Berry Gordy onu Tamla etiketiyle sözleşmeye bağladı. "Little Stevie Wonder" adını ise yapımcı Clarence Paul buldu.
-Instagram videosunda adı Gordy'nin koyduğu söyleniyor. Wikipedia ise bu ismi Clarence Paul'a atfediyor.
-Küçük bir çelişki de var. Rock and Roll Hall of Fame'in sayfası onun on iki yaşında keşfedildiğini yazıyor. Diğer kaynaklar on bir yaş diyor.
+On bir yaşındayken The Miracles grubundan Ronnie White'a şarkı söyledi ve White onu Motown'daki bir seçmeye götürdü.
+Berry Gordy onunla sözleşme imzaladı. "Little Stevie Wonder" adını ise yapımcı Clarence Paul buldu.
+Instagram videosunda adı Gordy'nin koyduğu söyleniyor ama kaynaklar bu ismi Clarence Paul'a veriyor.
+[EKRAN Wikipedia; Rock and Roll Hall of Fame]
+Küçük bir çelişki daha var. Rock and Roll Hall of Fame'in sayfası onun on iki yaşında keşfedildiğini yazıyor, diğer kaynaklar on bir yaş diyor.
 
 İki yıl sonra ilk büyük kırılma geldi.
-Guinness Dünya Rekorları'na göre "Fingertips (Part 2)" 10 Ağustos 1963'te Billboard Hot 100 listesinin zirvesine çıktığında Stevie 13 yaş 189 günlüktü. Bu onu listenin zirvesine çıkan en genç solo sanatçı yaptı.
-Şarkının bir tuhaflığı daha var. Songfacts'e göre listenin zirvesine çıkan taraf, plağın ikinci yüzündeki "Part 2"ydi ve bu şarkı ABD'de zirveye çıkan ilk canlı kayıt oldu. Aynı konserin albümü "Recorded Live: The 12 Year Old Genius" da albüm listesinin zirvesine çıktı.
+1963'te "Fingertips" listenin zirvesine çıktığında Stevie on üç yaşındaydı. Guinness'e göre bu onu listenin zirvesine çıkan en genç solo sanatçı yaptı.
+Tam olarak on üç yaş 189 günlüktü.
+Şarkının bir tuhaflığı daha var. Zirveye çıkan, bir konserden alınmış canlı bir kayıttı.
+Listeye giren kısım plağın ikinci yüzündeki ikinci bölümdü. Aynı konserin albümü de albüm listesinin zirvesine çıktı ve albümün adı hikâyeyi özetliyor, "Recorded Live: The 12 Year Old Genius".
+[EKRAN Guinness World Records; Songfacts]
 
 Ama çocuk yıldızların bilinen bir sorunu var. Büyüyorlar.
-Wikipedia'daki biyografisinin aktardığına göre sesi değişmeye başladığında bazı Motown yöneticileri onun sözleşmesini bitirmeyi düşündü.
-Bu yüzden 1960'ların sonundaki hitleri ayrı bir anlam taşıyor. [UYGAR bu dönemin şarkıları "For Once in My Life", "My Cherie Amour" ve "Signed, Sealed, Delivered I'm Yours" yayın yılları resmî kaynaktan doğrulandıktan sonra burada anılabilir. Doğrulanmazsa cümle silinir.]
+Biyografisinde aktarıldığına göre sesi değişmeye başladığında bazı Motown yöneticileri onun sözleşmesini bitirmeyi düşünmüş.
+[UYGAR 1960'ların sonundaki hitleri ("For Once in My Life", "My Cherie Amour", "Signed, Sealed, Delivered I'm Yours") yayın yılları resmî kaynaktan doğrulandıktan sonra burada anılabilir. Doğrulanmazsa cümle silinir.]
+[HÜKÜM, Uygar. Bu dönemden en sevdiğin şarkı ve neden, bir ya da iki cümle. Yoksa satır silinir.]
 
-### Bölüm 4. 6 Ağustos 1973 (06:00)
+### 1973'teki kaza (04:42)
 
 23 yaşındayken Stevie neredeyse ölüyordu.
-6 Ağustos 1973'te Kuzey Carolina'da, Salisbury yakınlarında, kuzeni John Wesley Harris'in kullandığı kiralık araba bir kamyonun arka kasasına çarptı.
+1973 yazında Kuzey Carolina'da, kuzeninin kullandığı araba bir kamyonun arkasına çarptı.
 
 Bu kazanın etrafında da efsaneler var.
 Yaygın anlatıma göre kamyon kütük taşıyordu ve bir kütük ön camdan girdi.
-Yerel gazete Salisbury Post'un yaptığı habere göre kamyon boştu ve olay yeri fotoğraflarında kütük değil, kırık tahtalar görünüyor. Stevie'nin 1976'da açtığı bir tazminat davasına göre kamyonun kasası alnına çarptı.
-Komada kaldığı süre de kaynaklara göre değişiyor. En yaygın rakam dört gün, ama anlatımlar dört ile on gün arasında oynuyor. Salisbury Post'un aktardığı dönemin gazete haberleri ise ertesi gün kısmen kendine geldiğini yazıyor.
+Yerel gazetenin araştırmasına göre ise kamyon boştu ve olay yeri fotoğraflarında kütük değil, kırık tahtalar görünüyor.
+[EKRAN Salisbury Post]
+Stevie'nin sonradan açtığı bir tazminat davasına göre kamyonun kasası alnına çarpmış.
+Komada kaldığı süre de kaynaktan kaynağa değişiyor. En yaygın rakam dört gün, ama anlatımlar dört ile on gün arasında oynuyor.
 
-Bu yüzden kazayı mitlerden ayırmak zor.
-Kesin olan şu. 25 Eylül 1973'te, kazadan 50 gün sonra, doktorların tavsiyesine karşın Boston'da Elton John'un konserine sürpriz bir konuk olarak çıktı.
-Tam bir dönüş değildi, tek bir sahne görünümüydü. Ama iki aydan kısa bir süre içinde yine bir sahnedeydi.
+Kesin olan bir şey var. Kazadan 50 gün sonra, doktorların tavsiyesine karşın Boston'da Elton John'un konserine sürpriz bir konuk olarak çıktı.
+Tam bir dönüş değildi, tek bir sahne görünümüydü. Ama iki aydan kısa bir süre sonra yine bir sahnedeydi.
+[EKRAN Ultimate Classic Rock]
 
-### Bölüm 5. Üç albüm, üç ödül (07:45)
+### Üç albüm, üç ödül (05:42)
 
 Kazadan sonraki yıllarda ödüller üst üste geldi.
 "Innervisions", "Fulfillingness' First Finale" ve "Songs in the Key of Life", üçü de Grammy'de Yılın Albümü ödülünü kazandı.
-Grammy'nin kendi sitesine göre Stevie, bu ödülü üç kez kazanan yalnızca üç sanatçıdan biri. Diğer ikisi Paul Simon ve Frank Sinatra.
-Wikipedia ise onu bu ödülü art arda çıkan üç albümüyle kazanan tek sanatçı olarak anıyor. Grammy'nin sitesinde bu "art arda" vurgusunu bulamadım. Bu yüzden onu Wikipedia'nın ifadesi olarak aktarıyorum.
+Grammy'nin kendi sitesine göre bu ödülü üç kez kazanan yalnızca üç sanatçı var. Stevie, Paul Simon ve Frank Sinatra.
+Wikipedia onu bu ödülü art arda çıkan üç albümle kazanan tek sanatçı olarak da anıyor. Grammy'nin sitesinde bu "art arda" vurgusunu görmedim, o yüzden bunu Wikipedia'nın ifadesi olarak aktarıyorum.
+Bugüne kadar 25 Grammy kazandı ve 75 kez aday oldu.
+[EKRAN Grammy.com]
 
-Grammy.com'a göre bugüne kadar 25 Grammy kazandı ve 75 kez aday oldu.
-1989'da Rock and Roll Hall of Fame'e alındı. Onu törende Paul Simon takdim etti. Yani Yılın Albümü ödülünü üç kez kazanan iki adam aynı sahnedeydi.
+1989'da Rock and Roll Hall of Fame'e alındı ve onu törende Paul Simon takdim etti. Yani Yılın Albümü ödülünü üç kez kazanan iki adam aynı sahnedeydi.
 
-### Bölüm 6. Bir şarkıyla bir tatil, bir ödülle bir yasak (09:00)
+[HÜKÜM, Uygar. Bu üç albümden hangisini daha çok sevdiğin ve bir cümlelik gerekçen. Ses betimi yalnızca kendi dinlemenden gelmeli. Yoksa satır silinir.]
+
+### Bir şarkı, bir ödül, bir yasak (06:47)
 
 Stevie'nin müziği sık sık siyasetin ortasına düştü.
-1980'de çıkardığı "Happy Birthday" şarkısı, Martin Luther King Jr.'ın doğum gününün ABD'de federal tatil olması için yürütülen kampanyayı destekliyordu.
+1980'de çıkardığı "Happy Birthday" şarkısı, Martin Luther King Jr.'ın doğum gününün ABD'de resmî tatil olması için yürütülen kampanyayı destekliyordu.
 
-1985'te "I Just Called to Say I Love You" ile En İyi Özgün Şarkı Oscar'ını kazandı. Ödülü Nelson Mandela adına kabul etti.
+1985'te "I Just Called to Say I Love You" ile Oscar kazandı ve ödülü Nelson Mandela adına kabul etti.
 Güney Afrika'daki apartheid rejimi bunun ardından onun müziğini yasakladı.
-Yasağın kapsamı konusunda kaynaklar ayrışıyor. OkayAfrica bunu 26 Mart 1985 tarihli bir yayın yasağı olarak anlatıyor. VH1 devlet yayıncısı SABC'nin bütün kataloğunu yasakladığını yazıyor. Bazı kaynaklar tüm satışları kapsayan bir yasaktan söz ediyor. Güney Afrika tarafından birincil bir belge bulamadım.
-OkayAfrica'nın aktardığına göre Stevie aynı yılın 14 Şubat'ında Washington'da apartheid karşıtı bir protestoda gözaltına da alınmıştı.
+Yasağın kapsamı konusunda kaynaklar ayrışıyor. Bazıları bunu radyoda yayın yasağı olarak anlatıyor, bazıları bütün kataloğun yasaklandığını yazıyor. Güney Afrika tarafından birincil bir belge bulamadım.
+[EKRAN OkayAfrica; VH1]
+Aynı yıl Washington'da apartheid karşıtı bir protestoda gözaltına da alınmıştı.
 
-2014'te Başkan Barack Obama, Beyaz Saray'daki bir törenle ona Başkanlık Özgürlük Madalyası'nı verdi. Tören 24 Kasım 2014'te yapıldı.
+2014'te Başkan Obama ona Beyaz Saray'da Başkanlık Özgürlük Madalyası'nı verdi.
+[EKRAN Beyaz Saray arşivi, 24.11.2014]
 
-### Bölüm 7. Şaka nasıl teoriye dönüştü (10:30)
+### Şaka nasıl teoriye dönüştü (07:36)
 
 Bu teorinin tek bir başlangıç tarihini bulamadım.
-Ama Stevie'nin kendisinin bu şakaya ne kadar erken katıldığını gösteren bir an var.
-7 Mayıs 1983'te Saturday Night Live programını hem sundu hem de müzik konuğu oldu. Eddie Murphy, Stevie taklidiyle zaten ünlüydü. O bölümde yapılan bir skeçte Stevie, kötü bir Stevie Wonder taklitçisini oynadı.
+Ama Stevie'nin bu şakaya ne kadar erken katıldığını gösteren bir an var.
+1983'te Saturday Night Live programını hem sundu hem de müzik konuğu oldu. Eddie Murphy o sıralar Stevie taklidiyle zaten ünlüydü. O bölümde yapılan bir skeçte Stevie, kötü bir Stevie Wonder taklitçisini oynadı.
+[EKRAN Ultimate Classic Rock]
 
-Yani Stevie kendi körlüğüyle şaka yapmayı kırk yılı aşkın süredir sürdürüyor.
-2017'de TMZ'ye "görme durumuyla ilgili gerçeği açıklayacağını" söyleyerek şaka yaptığı aktarılıyor. 2025'te Cardiff'te konuyu ciddi bir dille kapattı. 2026'da Chicago'da yeniden şakaya çevirdi.
+Yani Stevie kendi körlüğüyle kırk yılı aşkın süredir şaka yapıyor.
+2017'de görme durumuyla ilgili gerçeği açıklayacağını söyleyerek şaka yaptığı da aktarılıyor.
+Geçen yaz Galler'de konuyu ciddi bir dille kapattı, bu kış Chicago'da yeniden şakaya çevirdi.
 
 Bence teori iki şeyden besleniyor.
 Birincisi, Stevie'nin kendisi oyuna katılıyor ve bu oyun komik.
 İkincisi, birçok insanın kafasında kör birinin nasıl hareket edeceğine dair dar bir resim var. Sahnede kendinden emin yürüyen, maçta saha kenarında oturan, arkadaşlarıyla şakalaşan biri bu resme uymuyor.
-Görme engelli insanların bir kısmının ışığı ya da biçimleri az da olsa algılayabildiği biliniyor. Stevie'nin bugün ne kadar ışık algıladığına dair bir kaynak bulamadım. Bu yüzden o konuda bir şey söylemiyorum.
+Stevie'nin bugün ne kadar ışık algıladığına dair bir kaynak bulamadım, o yüzden o konuda bir şey söylemiyorum.
 
-Söyleyebileceğim şey şu. Onu gördüğüne dair tek bir tıbbi ya da güvenilir kanıt yok. Körlüğüne yol açan hastalık ise tıpta iyi tanımlanmış bir hastalık.
+Söyleyebileceğim şey şu kadar. Onun gördüğüne dair tek bir tıbbi ya da güvenilir kanıt yok. Körlüğüne yol açan hastalık ise tıpta iyi tanımlanmış bir hastalık.
 
 Chicago'daki o gece de bu şakadan ibaret değildi.
-Konser, "Songs in the Key of Life" albümünün 50. yılı için düzenlenen turun bir parçasıydı. Pollstar'ın duyurusuna göre tur 18 tarihten oluşuyordu. ABD ayağı 19 Kasım'da New York'taki Madison Square Garden'da başladı, 21 Kasım'da Chicago'ya, 23 Kasım'da Washington'daki Capital One Arena'ya uğradı.
-The Grio'nun aktardığına göre Chicago konseri kapalı gişeydi ve albümün tamamıyla birlikte üç saat sürdü. Chicago Sun-Times'ın eleştirisine göre Stevie sahnede Emmett Till'in ölümünden dünya liderlerine duyduğu hayal kırıklığına kadar pek çok konuya değindi.
+Konser, "Songs in the Key of Life" albümünün 50. yılı için düzenlenen turun bir parçasıydı.
+Tur Kasım'da New York'taki Madison Square Garden'da başladı ve Chicago'dan sonra Washington'a uğradı.
+Haberlere göre salon doluydu ve konser albümün tamamıyla birlikte üç saat sürdü. Stevie arada Emmett Till'den dünya liderlerine duyduğu hayal kırıklığına kadar pek çok konuya değindi.
+[EKRAN Pollstar; The Grio; Chicago Sun-Times]
 Yani 76 yaşındaki bir adam üç saat boyunca piyanonun başında oturdu, elli yıllık bir albümü baştan sona çaldı ve arada bir de kendi körlüğüyle şaka yaptı.
 
-### Kapanış (12:15)
+### Kapanış (09:45)
 
 Toparlarsam.
-Altı hafta erken doğan bir bebek, on bir yaşında Motown'la sözleşme imzaladı. On üç yaşında listenin zirvesine çıktı. Sesi değişince sözleşmesi tehlikeye girdi. Yirmi üç yaşında bir kazada neredeyse öldü ve elli gün sonra yine sahnedeydi. Arkasından gelen üç albümün üçü de Yılın Albümü oldu.
+Altı hafta erken doğan bir bebek on bir yaşında Motown'la sözleşme imzaladı. On üç yaşında listenin zirvesine çıktı. Sesi değişince sözleşmesi tehlikeye girdi. Yirmi üç yaşında bir kazada neredeyse öldü ve elli gün sonra yine sahnedeydi. Arkasından gelen üç albümün üçü de Yılın Albümü oldu.
 Bunların hepsini görmeden yaptı.
+[HÜKÜM, Uygar. Stevie Wonder'ın senin için ne ifade ettiği, bir ya da iki cümle.]
 
-Biri sana bir gün Stevie Wonder'ın aslında görebildiğini söylerse ona Chicago'daki teklifi hatırlat.
+Biri size bir gün Stevie Wonder'ın aslında görebildiğini söylerse ona Chicago'daki teklifi hatırlatın.
 Stevie arabanın kapısını açık tutuyor.
+
+Bu konuda farklı düşünüyorsanız ya da benim atladığım bir şey varsa yorumlara yazın.
+İzlediğiniz için teşekkürler. Kendinize iyi bakın.
 
 ---
 
@@ -145,6 +175,8 @@ Audit raporunda Video 4 doğrulama kaydı ve aşağıdaki açıklama kaynakças�
 1. Bölüm 3'teki 1960'ların sonu hitleri. Yayın yılları resmî kaynaktan doğrulanmadıkça cümle silinir.
 2. Chicago konuşmasının video kaydı bulunursa birebir alıntı eklenebilir. Şu an iki haber kaynağı sözleri biraz farklı aktarıyor, bu yüzden metin alıntı yerine aktarma kullanıyor.
 3. Instagram videosunun yaratıcısı anılacak mı.
+4. Metindeki `[HÜKÜM, Uygar ...]` satırları. Bunlar Uygar'ın kendi görüşü için bırakıldı. Referans üslup talimatı 2.3 ve 4'e göre hüküm, ses betimi ve kişisel yorum yapay zeka tarafından yazılmaz. Doldurulmayan satır silinir.
+5. `[EKRAN ...]` satırları kurguda alt yazı olarak kullanılacak. Konuşmada kaynak adı geçmediği için bu alt yazılar atlanmamalıdır.
 
 ## Açıklama kaynakçası (düz metin)
 
@@ -152,22 +184,26 @@ Audit raporunda Video 4 doğrulama kaydı ve aşağıdaki açıklama kaynakças�
 Kaynaklar
 Bu videodaki bilgiler 11.12.2026 tarihinde kontrol edildi. Yayından sonra bazı bilgiler değişmiş olabilir. Zaman etiketleri tahminidir.
 
-[00:00] TMZ. "Stevie Wonder Jokes About His Blindness, 'Get In The Car With Me'". 23.11.2026. https://tmz.com/2026/11/23/stevie-wonder-jokes-about-blindness (erişim 11.12.2026)
-[00:00] Music Times. Stevie Wonder'ın Chicago konserindeki sözleri. 24.11.2026. https://www.musictimes.com/articles/113375/20261124/stevie-wonder-tells-sight-rumors-get-car-me-chicago-show.htm (erişim 11.12.2026)
-[01:15] Sports Illustrated. Shaquille O'Neal'ın Stevie Wonder anekdotu. 13.12.2019. https://www.si.com/extra-mustard/2019/12/13/shaq-questions-stevie-wonder-blindness (erişim 11.12.2026)
-[01:35] Complex. Lionel Richie'nin anekdotu ve Stevie Wonder körlük söylentileri. https://www.complex.com/music/a/bernadette-giacomazzo/stevie-wonder-blindness-rumors-challenge (erişim 11.12.2026)
-[02:15] Wikipedia. "Stevie Wonder" (ön kaynak, asıl kaynaklar için dipnotlara bakılmalı). https://en.wikipedia.org/wiki/Stevie_Wonder (erişim 11.12.2026)
-[02:40] National Eye Institute. "Retinopathy of Prematurity". https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinopathy-prematurity (erişim 11.12.2026)
-[03:20] Biography.com. Stevie Wonder'ın körlüğü üzerine yazı. https://www.biography.com/musicians/stevie-wonder-blindness-vision-loss (erişim 11.12.2026)
-[03:50] MusicRadar. Stevie Wonder'ın Cardiff konserindeki sözleri. Temmuz 2025. https://www.musicradar.com/artists/singers-songwriters/but-seriously-you-know-the-truth-stevie-wonder-addresses-conspiracy-theory-that-he-isnt-actually-blind (erişim 11.12.2026)
-[03:50] AOL. Stevie Wonder söylentiye yanıt veriyor. https://www.aol.com/stevie-wonder-addresses-rumor-hes-133744509.html (erişim 11.12.2026)
-[04:50] Rock and Roll Hall of Fame. "Stevie Wonder". https://www.rockhall.com/inductees/stevie-wonder (erişim 11.12.2026)
-[05:10] Guinness World Records. "1963: Youngest solo artist at No.1". 2015. https://www.guinnessworldrecords.com/news/2015/8/60/1963-youngest-solo-artist-at-no-1-392993 (erişim 11.12.2026)
-[06:30] Salisbury Post. Stevie Wonder'ın 1973 kazası üzerine haber. https://www.salisburypost.com/?p=100289 (erişim 11.12.2026)
-[06:30] Ultimate Classic Rock. Stevie Wonder'ın araba kazası. https://ultimateclassicrock.com/stevie-wonder-car-accident/ (erişim 11.12.2026)
-[08:00] Grammy.com. "Stevie Wonder" sanatçı sayfası. https://www.grammy.com/artists/stevie-wonder/8257 (erişim 11.12.2026)
-[09:30] OkayAfrica. Stevie Wonder'ın müziğinin Güney Afrika'da yasaklanması. https://www.okayafrica.com/thirty-one-years-ago-today-stevie-wonders-music-was-banned-in-south-africa/244714 (erişim 11.12.2026)
-[09:45] VH1. Nelson Mandela'yı anma yazısı. https://www.vh1.com/news/dl4aam/remembering-nelson-mandela (erişim 11.12.2026)
-[10:10] Beyaz Saray arşivi. Başkanlık Özgürlük Madalyası töreni konuşması. 24.11.2014. https://obamawhitehouse.archives.gov/the-press-office/2014/11/24/remarks-president-presentation-medal-freedom (erişim 11.12.2026)
-[10:40] Ultimate Classic Rock. Eddie Murphy ve Stevie Wonder, SNL. https://ultimateclassicrock.com/eddie-murphy-stevie-wonder-snl/ (erişim 11.12.2026)
+[00:15] TMZ. "Stevie Wonder Jokes About His Blindness, 'Get In The Car With Me'". 23.11.2026. https://tmz.com/2026/11/23/stevie-wonder-jokes-about-blindness (erişim 11.12.2026)
+[00:15] Music Times. Stevie Wonder'ın Chicago konserindeki sözleri. 24.11.2026. https://www.musictimes.com/articles/113375/20261124/stevie-wonder-tells-sight-rumors-get-car-me-chicago-show.htm (erişim 11.12.2026)
+[01:20] Sports Illustrated. Shaquille O'Neal'ın Stevie Wonder anekdotu. 13.12.2019. https://www.si.com/extra-mustard/2019/12/13/shaq-questions-stevie-wonder-blindness (erişim 11.12.2026)
+[01:20] Complex. Lionel Richie'nin anekdotu ve Stevie Wonder körlük söylentileri. https://www.complex.com/music/a/bernadette-giacomazzo/stevie-wonder-blindness-rumors-challenge (erişim 11.12.2026)
+[02:25] National Eye Institute. "Retinopathy of Prematurity". https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/retinopathy-prematurity (erişim 11.12.2026)
+[02:40] Biography.com. Stevie Wonder'ın körlüğü üzerine yazı. https://www.biography.com/musicians/stevie-wonder-blindness-vision-loss (erişim 11.12.2026)
+[02:55] MusicRadar. Stevie Wonder'ın Cardiff konserindeki sözleri. Temmuz 2025. https://www.musicradar.com/artists/singers-songwriters/but-seriously-you-know-the-truth-stevie-wonder-addresses-conspiracy-theory-that-he-isnt-actually-blind (erişim 11.12.2026)
+[02:55] AOL. Stevie Wonder söylentiye yanıt veriyor. https://www.aol.com/stevie-wonder-addresses-rumor-hes-133744509.html (erişim 11.12.2026)
+[03:20] Wikipedia. "Stevie Wonder" (ön kaynak, asıl kaynaklar için dipnotlara bakılmalı). https://en.wikipedia.org/wiki/Stevie_Wonder (erişim 11.12.2026)
+[03:20] Rock and Roll Hall of Fame. "Stevie Wonder". https://www.rockhall.com/inductees/stevie-wonder (erişim 11.12.2026)
+[04:10] Guinness World Records. "1963: Youngest solo artist at No.1". 2015. https://www.guinnessworldrecords.com/news/2015/8/60/1963-youngest-solo-artist-at-no-1-392993 (erişim 11.12.2026)
+[04:10] Songfacts. "Fingertips (Part 2)" sayfası. https://www.songfacts.com/facts/stevie-wonder/fingertips-part-2 (erişim 11.12.2026)
+[05:05] Salisbury Post. Stevie Wonder'ın 1973 kazası üzerine haber. https://www.salisburypost.com/?p=100289 (erişim 11.12.2026)
+[05:40] Ultimate Classic Rock. Stevie Wonder'ın araba kazası. https://ultimateclassicrock.com/stevie-wonder-car-accident/ (erişim 11.12.2026)
+[06:20] Grammy.com. "Stevie Wonder" sanatçı sayfası. https://www.grammy.com/artists/stevie-wonder/8257 (erişim 11.12.2026)
+[07:25] OkayAfrica. Stevie Wonder'ın müziğinin Güney Afrika'da yasaklanması. https://www.okayafrica.com/thirty-one-years-ago-today-stevie-wonders-music-was-banned-in-south-africa/244714 (erişim 11.12.2026)
+[07:25] VH1. Nelson Mandela'yı anma yazısı. https://www.vh1.com/news/dl4aam/remembering-nelson-mandela (erişim 11.12.2026)
+[07:35] Beyaz Saray arşivi. Başkanlık Özgürlük Madalyası töreni konuşması. 24.11.2014. https://obamawhitehouse.archives.gov/the-press-office/2014/11/24/remarks-president-presentation-medal-freedom (erişim 11.12.2026)
+[08:00] Ultimate Classic Rock. Eddie Murphy ve Stevie Wonder, SNL. https://ultimateclassicrock.com/eddie-murphy-stevie-wonder-snl/ (erişim 11.12.2026)
+[09:30] Pollstar. Songs in the Key of Life turu duyurusu. 8.9.2026. https://news.pollstar.com/2026/09/08/stevie-wonder-announces-songs-in-the-key-of-life-performances-tour-for-50th-anniversary/ (erişim 11.12.2026)
+[09:30] Chicago Sun-Times. Chicago konseri eleştirisi. 22.11.2026. https://chicago.suntimes.com/music/2026/11/22/review-stevie-wonderchicago-songs-in-the-key-of-life-tour (erişim 11.12.2026)
+[09:30] The Grio. Chicago konseri haberi. Bağlantı yayından önce eklenecek.
 ```

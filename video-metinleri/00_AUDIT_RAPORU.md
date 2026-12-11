@@ -194,22 +194,25 @@ Kurallar kullanıcı tercihleri, Araştırma Kılavuzu 11, Humanizer house style
 
 | Kontrol | V1 | V2 | V3 | V4 | V5 |
 |---|---|---|---|---|---|
-| Konuşulan metin, kelime | 1.411 | 1.409 | 1.440 | 1.309 | 1.299 |
-| Tahmini süre, dakikada 110 ile 130 kelime | 10,8 ile 12,8 | 10,8 ile 12,8 | 11,1 ile 13,1 | 10,1 ile 11,9 | 10,0 ile 11,8 |
+| Konuşulan metin, kelime (sürüm 2) | 1.268 | 1.275 | 1.219 | 1.197 | 1.247 |
+| Tahmini süre, dakikada 110 ile 130 kelime | 9,8 ile 11,5 | 9,8 ile 11,6 | 9,4 ile 11,1 | 9,2 ile 10,9 | 9,6 ile 11,3 |
+| Uygar'ın dolduracağı satır ([HÜKÜM] ve [UYGAR]) | 5 | 6 | 6 | 4 | 1 |
+| Konuşmada geçen yazar ya da dergi adı | 0 | 0 | 0 | 0 | 0 |
+| 25 kelimeyi aşan cümle | 0 | 0 | 0 | 2 | 0 |
 | Uzun tire | 0 | 0 | 0 | 0 | 0 |
 | Kısa tire (noktalama olarak) | 0 | 0 | 0 | 0 | 0 |
 | Cümle içi iki nokta | 0 | 0 | 0 | 0 (yalnızca albüm adında) | 0 |
 | Soru işareti | 0 | 0 | 0 | 0 | 0 (yalnızca kitap adında) |
 | Retorik soru cevap, "hayal edin" açılışı | Yok | Yok | Yok | Yok | Yok |
 
-Süre tahmini Türkçe anlatım için dakikada 110 ile 130 kelime varsayımıyla yapıldı. Görsel aralar ve vurgu duraklarıyla birlikte metinlerin 10 ile 14 dakika arasına düşmesi beklenir. V4 ve V5 aralığın alt ucunda kalıyor. Uzatmak gerekirse Uygar'ın kişisel bölümleri doğal bir genişleme alanı.
+Süre tahmini Türkçe anlatım için dakikada 110 ile 130 kelime varsayımıyla yapıldı. Sürüm 2'de akademik ayrıntı çıkarıldığı için yazılı metin 1.200 ile 1.275 kelimeye indi. Uygar'ın dolduracağı satırlar, görsel aralar ve vurgu duraklarıyla birlikte metinlerin 10 ile 13 dakika arasına düşmesi beklenir. V4 ve V5 aralığın alt ucunda kalıyor.
 
 ### Kalan üslup notları
 
-1. Metinlerde "bulamadım" ifadesi birkaç kez geçiyor. Kılavuz 11.4 doğrulama sürecinin metne sızmamasını istiyor. Öte yandan bu cümleler kanıt boşluğunu dürüstçe söylemenin en kısa yolu. Bunu Uygar'ın kararına bırakıyorum. Alternatif ifade "bunu ölçen bir çalışma bilmiyorum" olabilir.
-2. İki karşıtlık cümlesi `anti-ai-writing` hollow ile earned testinden geçecek biçimde bırakıldı, çünkü B tarafı somut. Bunlar V2'deki "künye kaybolmadı, uygulamanın birkaç tık içine taşındı" ve V4'teki "tam bir dönüş değildi, tek bir sahne görünümüydü" cümleleri. Humanizer house style 5. kural bu kalıbı tamamen yasaklıyor. Uygar bu sıkılığı isterse iki cümle de düz iddiaya çevrilebilir.
+1. Metinlerde "bulamadım" ifadesi birkaç kez geçiyor. Referans üslup talimatı 5 belirsizliği açıkça söylemeyi ("bilmiyorum", "kaynağını bulamadım") istediği için sürüm 2'de bu ifadeler bilinçli olarak korundu.
+2. Bir karşıtlık cümlesi `anti-ai-writing` hollow ile earned testinden geçecek biçimde bırakıldı, çünkü B tarafı somut. Bu V4'teki "tam bir dönüş değildi, tek bir sahne görünümüydü" cümlesi. Humanizer house style 5. kural bu kalıbı tamamen yasaklıyor. Uygar bu sıkılığı isterse cümle düz iddiaya çevrilebilir. V2'deki künye cümlesi sürüm 2'de düz iddiaya çevrildi. V2 ve V4'teki "müzikle değil, podcast önerileriyle" ve "kütük değil, kırık tahtalar" cümleleri birer düzeltme olduğu için korundu.
 3. Kancalar `viral-hooks` dört katil testine göre yazıldı. Ses kontrolü voice-dna profili olmadığı için yapılamadı.
-4. Kapanış satırları `storytelling` "last dab" kuralına göre kancaya bağlandı. V1 ritme, V2 algoritmaya, V3 yüzde 37'ye, V4 arabaya, V5 16 rakamına geri dönüyor.
+4. Kapanış satırları `storytelling` "last dab" kuralına göre açılışa bağlandı. V1 ritme, V2 algoritmaya, V3 yüzde 37'ye, V4 arabaya, V5 16 rakamına geri dönüyor. Sürüm 2'de bu satırların ardına referans talimatın 2.9 maddesindeki yorum daveti, teşekkür ve veda eklendi.
 
 ## 6. Güncellik notu
 
@@ -227,8 +230,43 @@ Yayından hemen önce yeniden bakılması gerekenler aşağıdadır.
 ## 7. Uygar'ın vermesi gereken kararlar
 
 1. Instagram videolarının yaratıcıları adıyla anılacak mı. Metinler şu an ad vermiyor.
-2. `[UYGAR ...]` ile işaretli kişisel bölümler dolduruluyor mu, yoksa siliniyor mu.
+2. `[UYGAR ...]` ve `[HÜKÜM, Uygar ...]` ile işaretli kişisel bölümler dolduruluyor mu, yoksa siliniyor mu.
 3. Video 5'teki "eski söz" cümlesi kalacak mı.
 4. Video 5 yayından önce bir hukukçuya okutulacak mı. Ben bunu öneriyorum.
-5. Üslup denetimindeki "bulamadım" ve karşıtlık cümlesi kararları.
+5. Üslup denetimindeki karşıtlık cümlesi kararı.
+7. Hitap biçimi. Sürüm 2 referans videodaki gibi izleyiciye "siz" diye sesleniyor. Uygar tekil "sen" hitabını tercih ederse metin buna çevrilebilir.
+8. Bağlantısı eksik iki kaynak. Video 3'te Hargreaves ve North 1999, Video 4'te The Grio haberi.
 6. "Özet düzeyi" olarak işaretlenen kaynakların açılıp okunması. Kılavuz 2.5 ve 9.2 madde 5 bunu şart koşuyor ve bu adım tamamlanmadan kaynakçalar yayına hazır sayılmaz.
+
+## 8. Sürüm 2 revizyonu (11.12.2026)
+
+Kullanıcı geri bildirimi, metinlerin makale bilgisi ve makaleler hakkında konuşmaya fazla yer verdiğiydi. Revizyon Referans_Uslup_Talimati.md (Muse referans videosu) ve content-skills paketindeki `dumbify`, `storytelling` ve `anti-ai-writing` kurallarıyla yapıldı.
+
+### Yapılan değişiklikler
+
+| Değişiklik | Dayanak |
+|---|---|
+| Yazar adları, dergi adları, örneklem sayıları ve ondalıklı yüzdeler konuşmadan çıkarıldı. Kaynak adı `[EKRAN ...]` alt yazısına, tam künye açıklama kaynakçasına taşındı. | dumbify hamle 1 ve 7, kullanıcı geri bildirimi |
+| Ondalıklı rakamlar yuvarlandı (yüzde 28,90 yerine yaklaşık yüzde 29, yüzde 11,51 yerine yaklaşık yüzde 12, yüzde 49,6 yerine yarıya yakın). Anlam değişmedi. | dumbify hamle 4 |
+| Her bölüm hükümle açılıyor, gerekçe hemen ardından geliyor ("Kısa cevabım hayır", "Kısa cevap, kısmen evet"). | Referans 2.3 ve 5 |
+| Açılışlar selamlama, neden şimdi ve plan cümlesiyle başlıyor. | Referans 2.1 |
+| Kapanışlar yorum daveti, teşekkür ve "Kendinize iyi bakın" ile bitiyor. | Referans 2.9 |
+| Tahminler "bana öyle geliyor", "bu benim tahminim" ile işaretlendi. | Referans 2.5 ve 2.6 |
+| Uygar'a ait hüküm ve kişisel yorum için `[HÜKÜM, Uygar ...]` yer tutucuları eklendi. Yapay zeka hüküm yazmadı. | Referans 2.3 ve 4 |
+| Soyut bulgular örnekle anlatıldı (V2'de caz ve metal dinleyicisi örneği, V5'te zamanaşımı ve vasilik tanımları). | dumbify hamle 7 |
+| Bazı ikincil çalışmalar konuşmadan çıkarıldı ya da tek cümleye indi (V1'de Mehr 2013 çalışması, V2'de iki araştırma topluluğu arasındaki boşluk notu, V3'te ağ bilimi ön baskısı, V4'te tur tarihlerinin ayrıntısı). Bu kaynaklar kaynakçadan da çıkarıldı. | Referans 5, yoğunluk |
+| V1'deki "Peki ne yapmalı" başlığı "Benim vardığım yer" olarak değiştirildi. | Referans 1 numaralı kural 3 |
+| Kaynakça zaman etiketleri yeni akışa göre yeniden hesaplandı. V3'e Interiano, Mauch ve Hargreaves ve North, V4'e Songfacts, Pollstar, Chicago Sun-Times ve The Grio eklendi. Bu kaynaklar sürüm 1 metninde de kullanılmıştı ama kaynakçada eksikti. | Araştırma Kılavuzu 9.2 |
+
+### Doğruluk kontrolü
+
+Sürüm 2'ye yeni olgu eklenmedi. Eklenen paragraflar ya bu raporun 4. bölümünde kaydı bulunan olgulardan ya da açıklayıcı örneklerden oluşuyor. Sadeleştirme sırasında anlamı değişebilecek dört yer ayrıca kontrol edildi.
+
+| Yer | Sürüm 1 | Sürüm 2 | Sonuç |
+|---|---|---|---|
+| V1, Trainor 1996 | Altı şarkı çiftinin beşinde | Altı şarkının beşinde | Aynı bilgi |
+| V1, Hepper 1991 | Maruz kalan grupta yedi bebek, yaklaşık üç hafta | Bir avuç bebek, birkaç hafta | Yuvarlama, anlam korunuyor |
+| V3, de Witte 2020 | 104 çalışma, 9.617 katılımcı | Yüzden fazla deney | Yuvarlama, anlam korunuyor |
+| V5, Bellino kararı | "Ciddi fiziksel yaralanma riski" unsuru | Yasanın aradığı unsurlar | Genelleme, kaynakla çelişmiyor |
+
+Konuşmadan çıkan ama hâlâ tek kaynağa dayanan bilgilerde kaynak adı konuşmada korunuyor ("Grammy'nin kendi sitesine göre", "Spotify'ın kendi açıklamasına göre", "Wikipedia'nın ifadesi"). Video 5'te dava bilgilerinin hepsi "haberlere göre", "iddia ediyor" ve "reddediyor" diliyle kaldı ve her paragrafın ekran kaynağı var.
