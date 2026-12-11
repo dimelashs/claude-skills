@@ -2,7 +2,7 @@
 
 Format: YouTube, kameraya konuşma. Hedef süre 10 ile 12 dakika.
 Ses profili (voice-dna) olmadığı için ses kontrolü yapılmadı (voice unverified).
-Üslup Referans_Uslup_Talimati.md'ye göre sohbet diliyle yeniden yazıldı (sürüm 2). Akademik künyeler konuşmadan çıkarılıp [EKRAN] alt yazısına ve kaynakçaya taşındı.
+Üslup Referans_Uslup_Talimati.md'ye göre sohbet diliyle yazıldı ve `dumbify` kurallarıyla günlük konuşma diline sadeleştirildi (sürüm 3). Akademik künyeler konuşmadan çıkarılıp [EKRAN] alt yazısına ve kaynakçaya taşındı.
 
 ## Başlık önerileri
 
@@ -19,146 +19,145 @@ Not. Köşeli [EKRAN ...] satırları konuşulmaz. Kaynağın adı o sırada ekr
 [GÖRSEL boş koltuklu bir konser salonu, ardından telefonda açık bir klasik müzik çalma listesi]
 
 Selamlar. Bu hafta klasik müziği konuşmak istiyorum.
-Instagram'da piyano başında bir müzisyenin çektiği bir video izledim ve videodaki üç iddia aklımda kaldı.
-Birincisi, klasik müzik sıkıcı değil.
-İkincisi, klasik müzik tek bir eserin içinde pop müzikten daha geniş bir duygu aralığı sunuyor.
-Üçüncüsü, stresliyken yoğun bir klasik piyano parçası çalmak bildiği en iyi rahatlama yolu.
-Adil olmak için ekleyeyim, pop müziğin de karmaşık ve duygusal olabileceğini kabul ediyordu.
+Instagram'da piyano başında bir müzisyenin çektiği bir video izledim. Videoda üç şey söylüyordu ve üçü de aklımda kaldı.
+Bir, klasik müzik sıkıcı değil.
+İki, klasik müzik tek bir eserde pop müzikten çok daha fazla duygu yaşatıyor.
+Üç, stresliyken hızlı ve zor bir piyano parçası çalmak, bildiği en iyi rahatlama yolu.
+Hakkını da vereyim, pop müziğin de derin ve duygusal olabileceğini kabul ediyordu.
 
-Bu üç iddiaya sırayla bakacağım. Birincisi büyük ölçüde zevk meselesi, öbür ikisi ise test edilebilir.
+Bu üç fikre sırayla bakacağız. Birincisi daha çok zevk meselesi. Öbür ikisini ise araştırmalarla kontrol edebiliyoruz.
 [UYGAR neden şimdi. Videonun karşına nasıl çıktığına dair bir cümle eklenebilir. Yoksa satır silinir.]
 
-### Klasik müzik sıkıcı mı (00:51)
+### Klasik müzik sıkıcı mı (00:52)
 
-İlginç bir veriyle başlayayım.
-2020'de yayımlanan bir rapora göre Deezer'daki klasik müzik dinlemelerinin yüzde 37'si 35 yaş altındaki kullanıcılardan geliyordu.
-[EKRAN BPI, Deezer, Royal Philharmonic Orchestra, 2020]
+Şaşırtıcı bir veriyle başlayayım.
+2020'de çıkan bir rapora göre Deezer'da dinlenen klasik müziğin yüzde 37'sini 35 yaşın altındakiler dinliyordu.
 Aynı raporda İngiltere için bu oran yüzde 31.
-Tek bir platform ve altı yıllık bir veri, genelleme için zayıf. Ama "klasik müziği yalnızca yaşlılar dinler" fikriyle uyuşmuyor.
+[EKRAN BPI, Deezer, Royal Philharmonic Orchestra, 2020]
+Tek bir uygulama ve altı yıllık bir veri, o yüzden buradan büyük bir sonuç çıkarmayalım. Ama "klasik müziği sadece yaşlılar dinler" fikrine pek uymuyor.
 
-Konser salonlarına bakınca tablo değişiyor.
-ABD'de 2022'de yetişkinlerin yalnızca yüzde 5 kadarı canlı bir klasik müzik performansına gitmiş.
-Aynı ankette herhangi bir sanat etkinliğine yüz yüze katılım da önceki ankete göre düşmüş. Vakıf bu düşüşün bir kısmını pandeminin süren etkisine bağlıyor. Yani salonlar yalnızca klasik müzik için boşalmıyor.
-Klasik müzik ABD müzik pazarının yüzde birinden bile az. Taylor Swift'in şarkıları ABD'de caz ve klasik müziğin toplamından daha çok dinleniyor.
+Konser salonlarına bakınca durum değişiyor.
+ABD'de 2022'de yetişkinlerin sadece yüzde 5 kadarı bir klasik müzik konserine gitmiş.
+Aynı ankette, herhangi bir sanat etkinliğine gidenlerin oranı da bir önceki ankete göre düşmüş. Ankette bunun bir kısmı pandeminin etkisine bağlanıyor. Yani salonlar sadece klasik müzikte boşalmıyor.
+Dinleme tarafında da rakamlar küçük. Klasik müzik, ABD'de dinlenen bütün müziğin yüzde birinden bile az. Taylor Swift'in şarkıları ABD'de caz ve klasik müziğin toplamından daha çok dinleniyor.
 [EKRAN National Endowment for the Arts, 2022; Luminate verisi, Music Business Worldwide]
 
 Bu rakamlar küçük, ama hiçbiri "sıkıcı" kelimesini ölçmüyor.
-Konsere gitmemenin bilet fiyatı, şehirde salon olmaması, kıyafet ve davranış kuralları gibi bir sürü nedeni olabilir.
-Bir türün az dinlenmesi, sıkıcı bulunduğunu da göstermiyor.
-İnsanların klasik müziği sıkıcı bulduğunu söyleyen büyük ve güncel bir anket de bulamadım.
+Konsere gitmemenin bir sürü sebebi olabilir. Bilet pahalı olabilir, şehirde salon olmayabilir, ne giyeceğinizi ve nasıl davranacağınızı bilmeyebilirsiniz.
+Bir müziğin az dinlenmesi, insanların onu sıkıcı bulduğunu da göstermez.
+İnsanlara klasik müziği sıkıcı bulup bulmadıklarını soran büyük ve yeni bir anket de bulamadım.
 
-Benim okumam şu yönde. Klasik müzik evde, kulaklıkta dinleniyor ve salona daha az gidiliyor.
-Salonun resmiyetinin bunda payı olabilir. Bunu ölçen bir çalışma görmediğim için bunu bir tahmin olarak söylüyorum.
+Bana öyle geliyor ki klasik müzik artık evde, kulaklıkta dinleniyor ve salona daha az gidiliyor.
+Salonların o resmi havasının da bunda payı olabilir. Ama bunu ölçen bir araştırma görmedim, o yüzden bu benim tahminim.
 
-### Zevk nereden geliyor (02:27)
+### Zevk nereden geliyor (02:35)
 
-Müzik psikolojisi bir konuda net. Zevk kişiden kişiye değişiyor ve kişilikle bağlantılı.
-İnsanların müzik tercihlerini gruplayan çalışmalarda klasik müzik, opera ve caz genellikle aynı kümeye düşüyor. Araştırmacılar bu kümeye "sofistike" ya da "düşünsel ve karmaşık" müzik diyor.
+Müzik psikolojisi bir konuda net. Müzik zevki kişiden kişiye değişiyor ve kişilikle bağlantılı.
+İnsanların sevdiği müzikleri gruplayan araştırmalarda klasik müzik, opera ve caz genelde aynı gruba düşüyor. Araştırmacılar bu gruba "sofistike" ya da "düşündüren, karmaşık" müzik diyor.
 [EKRAN Rentfrow ve Gosling, 2003; Rentfrow, Goldberg, Levitin, 2011]
-Bu yüzden "klasik müzik sıkıcı" cümlesi de "klasik müzik sıkıcı değil" cümlesi de bir kişinin zevkini anlatıyor.
+Yani "klasik müzik sıkıcı" diyen de "sıkıcı değil" diyen de aslında kendi zevkini anlatıyor.
 
 Bir de alışkanlık meselesi var.
-Müzik psikolojisinde "open-earedness" diye bir kavram var. Kabaca alışılmadık müziğe açık olmak demek.
-Küçük çocuklar alışılmadık türleri kolayca kabul ediyor ve bu açıklık yaşla azalıyor.
-Pratikte bu şöyle görünüyor. Okul öncesindeki bir çocuk caza da, operaya da, bir halk ezgisine de çoğu zaman aynı merakla bakabiliyor. Birkaç yıl sonra aynı çocuk arkadaşlarının dinlediği şeyin dışına çıkmak istemeyebiliyor.
-Bir çalışmada çok ilginç bir ayrıntı var. İlkokulun ilk yıllarındaki düşüş, dinletilen örneklerden klasik müzik çıkarıldığında kayboluyor.
+Müzik psikolojisinde "open-earedness" diye bir kavram var. Kabaca yeni ve alışılmadık müziğe açık olmak demek.
+Küçük çocuklar alışmadıkları müzikleri kolayca kabul ediyor. Büyüdükçe bu azalıyor.
+Günlük hayatta bu şöyle görünüyor. Okul öncesindeki bir çocuk caza da, operaya da, bir halk türküsüne de çoğu zaman aynı merakla bakabiliyor. Birkaç yıl sonra aynı çocuk, arkadaşlarının dinlediği şeyin dışına çıkmak istemeyebiliyor.
+Bir araştırmada ilginç bir ayrıntı var. İlkokulun ilk yıllarındaki bu düşüş, dinletilen müziklerden klasik müzik çıkarılınca ortadan kalkıyor.
 [EKRAN Kopiez; British Journal of Music Education]
 
-Bana öyle geliyor ki çocukken hiç klasik müzik duymamış biri için bu müzik yabancı geliyor. Yabancı gelen şey de kolayca "sıkıcı" diye etiketleniyor.
-Bunu test eden bir çalışma bulamadım, o yüzden bir tahmin olarak bırakıyorum.
+Bana öyle geliyor ki çocukken hiç klasik müzik duymamış biri için bu müzik yabancı geliyor. Yabancı gelen şeye de kolayca "sıkıcı" deniyor.
+Bunu test eden bir araştırma bulamadım, o yüzden bunu bir tahmin olarak bırakıyorum.
 [HÜKÜM, Uygar. Klasik müzikle kendi ilişkin ve onu sıkıcı bulup bulmadığın, bir ya da iki cümle.]
 
-### Duygu aralığı (04:01)
+### Daha fazla duygu (04:09)
 
-İkinci iddia, klasik müziğin tek bir eserde daha geniş bir duygu aralığı sunduğu.
-Bunu doğrudan ölçen bir çalışma bulamadım.
-Böyle bir şeyi ölçmek için dinleyicilerin bir eser boyunca hissettiklerini anbean işaretlemesi gerekir. Bunu klasikle popu karşılaştırarak yapan bir araştırmaya rastlamadım.
-Yakın sorulara bakan çalışmalar ise var.
+İkinci fikir, klasik müziğin tek bir eserde pop'tan daha fazla duygu yaşattığı.
+Bunu doğrudan ölçen bir araştırma bulamadım.
+Bunu ölçmek için insanların bir eseri dinlerken her an ne hissettiğini işaretlemesi gerekir. Bunu klasik ile pop'u karşılaştırarak yapan bir araştırmaya rastlamadım.
+Ama yakın konulara bakan araştırmalar var.
 
-Bu yıl yayımlanan bir çalışmanın basın özetine göre klasik müzik ve caz, nota seçiminde diğer türlerden daha karmaşık.
+Bu yıl çıkan bir araştırmanın basın haberine göre klasik müzik ve caz, nota seçiminde diğer türlerden daha karmaşık.
 Ama bu fark yirminci yüzyıl boyunca azalmış ve türler birbirine yaklaşmış.
-Çalışmanın kendisini okumadım, basın özetinden aktarıyorum.
+Araştırmanın kendisini okumadım, haberden aktarıyorum.
 [EKRAN Scientific Reports, 2026, basın özeti]
-Bir de şunu eklemek lazım. Karmaşıklık duygu aralığıyla aynı şey değil. Çok sayıda farklı nota tek bir duyguyu da taşıyabilir.
+Bir şeyi de eklemek lazım. Karmaşık olmak, daha fazla duygu demek değil. Bir sürü farklı nota tek bir duyguyu da anlatabilir.
 
-Duyguların kendisini sınıflandıran bir model de var. Bu modelde müziğin uyandırdığı dokuz duygu sayılıyor. Hayranlık, aşkınlık, şefkat ve nostalji bunlardan birkaçı.
-Model farklı türlerden örneklerle kurulmuş, ama klasik ile popu karşılaştırmıyor.
+Müziğin bize hissettirdiği duyguları listeleyen bir model de var. Bu modelde dokuz duygu sayılıyor. Hayranlık, kendinden geçme, şefkat ve nostalji bunlardan birkaçı.
+Model farklı türlerden örneklerle hazırlanmış, ama klasik ile pop'u karşılaştırmıyor.
 [EKRAN Zentner ve ark., 2008]
 
 Pop tarafında ise ilginç bir değişim var.
-1965 ile 2009 arasındaki Billboard şarkılarına bakan bir çalışmaya göre minör tonda yazılan şarkıların oranı yaklaşık iki katına çıkmış ve ortalama tempo düşmüş.
-Yazarlar bunun şarkılardaki duygusal işaretleri daha karışık, daha belirsiz hale getirdiğini söylüyor.
+Bir araştırma 1965 ile 2009 arasında ABD listelerine giren şarkılara bakmış. Minör tonda, yani kulağa daha hüzünlü gelen tonda yazılan şarkıların oranı yaklaşık iki katına çıkmış. Şarkılar ortalamada yavaşlamış.
+Araştırmacılar bunun şarkıların duygusunu daha karışık hale getirdiğini söylüyor.
 [EKRAN Schellenberg ve von Scheve, 2012]
-İngiltere'de 1985 ile 2015 arasında çıkan şarkılara bakan başka bir çalışmaya göre de liste şarkıları zamanla daha az mutlu ve biraz daha hüzünlü hale gelmiş. Hit olanlar ise hâlâ daha neşeli.
+Başka bir araştırma da İngiltere'de 1985 ile 2015 arasında çıkan şarkılara bakmış. Listedeki şarkılar zamanla daha az mutlu, biraz daha hüzünlü olmuş. Hit olanlar ise hâlâ daha neşeli.
 [EKRAN Interiano ve ark., 2018]
-Öte yandan bazı çalışmalar pop müziğin tınılarının zamanla birbirine benzediğini ve kayıtların sesinin giderek yükseldiğini de buluyor.
+Öte yandan bazı araştırmalar, pop şarkılarının seslerinin zamanla birbirine benzediğini ve kayıtların sesinin giderek yükseldiğini buluyor.
 [EKRAN Serrà ve ark., 2012]
-
-Bir başka çalışma 1960 ile 2010 arasında listeye giren yaklaşık 17 bin kaydı inceledi. Pop müziğin sürekli değiştiğini ve bu değişimin birkaç büyük sıçramayla geldiğini buldu.
+Bir başka araştırma, 1960 ile 2010 arasında ABD listelerine giren yaklaşık 17 bin şarkıya baktı. Pop müziğin sürekli değiştiğini ve bu değişimin birkaç büyük sıçramayla geldiğini buldu.
 [EKRAN Mauch ve ark., 2015]
-Bu çalışmaların hiçbiri klasik müzikle karşılaştırma yapmıyor.
-Ama pop müziğin tek bir duygudan ibaret olmadığını gösteriyor. Videodaki "pop da duygusal olabilir" kabulü bununla uyuşuyor.
 
-Çok bölümlü bir eserde ilk bölüm hızlı ve gergin, ikinci bölüm yavaş ve hüzünlü, son bölüm coşkulu olabilir.
-Bence çok bölümlü klasik eserlerin farklı bölümlerde farklı tempo ve tonlar kullanması, geniş bir duygu aralığına zemin hazırlıyor. Pop şarkılarının daha kısa olması da bir sınır koyuyor olabilir.
+Bu araştırmaların hiçbiri pop'u klasik müzikle karşılaştırmıyor.
+Ama pop'un tek bir duygudan ibaret olmadığını gösteriyor. Videodaki "pop da duygusal olabilir" lafı da buna uyuyor.
+
+Bir de klasik eserlerin yapısı var. Birkaç bölümden oluşan bir eserde ilk bölüm hızlı ve gergin, ikinci bölüm yavaş ve hüzünlü, son bölüm coşkulu olabilir.
+Bence bu, tek bir eserde daha fazla duyguya yer açıyor. Pop şarkılarının kısa olması da bir sınır koyuyor olabilir.
 Bu benim tahminim, ölçülmüş bir şey değil.
 [UYGAR burada kendi sevdiğin bir klasik eserden, bölümleri arasındaki farkı anlatan gerçek bir örnek verebilirsin. Eser adı, besteci ve bölüm bilgisi yayından önce doğrulanmalı. Yoksa paragraf silinir.]
-[HÜKÜM, Uygar. Bu iddiaya ne kadar katıldığın, bir cümle.]
+[HÜKÜM, Uygar. Bu fikre ne kadar katıldığın, bir cümle.]
 
-### Stres ve piyano (07:04)
+### Stres ve piyano (07:11)
 
-Üçüncü iddia en kişisel olanı. Önce sağlam kısımla başlayayım.
+Üçüncü fikir en kişisel olanı. Önce sağlam kısımdan başlayayım.
 
-Yüzden fazla deneyi bir araya getiren bir analize göre müzik stresi azaltıyor.
-Etki nabız ve tansiyon gibi bedensel ölçümlerde küçük ile orta arasında. İnsanların kendi hissettiği streste ise biraz daha büyük.
+Yüzden fazla deneyi bir araya getiren büyük bir çalışmaya göre müzik stresi azaltıyor.
+Nabız ve tansiyon gibi vücut ölçümlerinde etki küçük ile orta arası. İnsanların kendi hissettiği streste ise biraz daha büyük.
 [EKRAN de Witte ve ark., 2020]
-Yalnızca bir terapistin yönettiği müzik terapisi çalışmalarına bakınca etki daha büyük çıkıyor. Ama terapistle yapılan bir seans, evde kendi başınıza piyano çalmakla aynı şey değil.
+Sadece bir müzik terapistinin yönettiği seanslara bakınca etki daha da büyük çıkıyor. Ama terapistle yapılan bir seans, evde tek başınıza piyano çalmakla aynı şey değil.
 
-İnsanların müziği bilerek ruh halini düzenlemek için kullandığı da biliniyor.
-Gençlerle yapılan görüşmelerde teselli bulmak, dikkat dağıtmak ve eğlenmek gibi yollar sayılmış.
+İnsanların müziği bilerek, kendi modlarını değiştirmek için kullandığı da biliniyor.
+Gençlerle yapılan görüşmelerde teselli bulmak, kafayı dağıtmak ve eğlenmek gibi yollar sayılmış.
 [EKRAN Saarikallio ve Erkkilä, 2007]
-Bu çalışma görüşmelere dayanıyor, yani müziğin başka yollardan daha iyi çalıştığını göstermiyor. İnsanların müziği nasıl kullandığını gösteriyor.
-Müziğin gündelik hayattaki temel işlevleri sayılırken ruh hali yönetimi, kimlik ve ilişkilerin yanında hep anılıyor.
+Bu araştırma görüşmelere dayanıyor. Müziğin başka yollardan daha iyi olduğunu göstermiyor. Sadece insanların müziği nasıl kullandığını gösteriyor.
+Müziğin günlük hayattaki işlerinden söz eden araştırmacılar da modumuzu düzenlemeyi hep sayıyor. Kim olduğumuzu göstermek ve başkalarıyla bağ kurmak da bu listede.
 [EKRAN Hargreaves ve North, 1999]
-Yani videodaki kişinin yaptığı şey çok yaygın bir davranış. Stresliyken müziğe dönen tek kişi o değil.
+Yani videodaki kişinin yaptığı şey çok yaygın. Stresliyken müziğe sarılan tek kişi o değil.
 
-Şimdi karışık kısma geçeyim.
-"Müzik stres hormonunu düşürür" cümlesi o kadar basit değil.
-Bir deneyde kadınlara bir stres testi uygulanmış ve bir gruba testten önce rahatlatıcı müzik dinletilmiş.
-Müzik vücudun toparlanmasını hızlandırmış. Ama stres hormonu kortizol, beklenenin tersine en yüksek seviyeye bu grupta çıkmış.
-Araştırmacılar müziğin stresi azalttığını söylemek için erken olabileceğini yazmış.
+Şimdi karışık kısma geçelim.
+"Müzik stres hormonunu düşürür" lafı o kadar basit değil.
+Bir deneyde kadınlara stresli bir test yaptırılmış. Bir gruba testten önce sakinleştirici bir müzik dinletilmiş.
+Müzik, vücudun stresten sonra toparlanmasını hızlandırmış. Ama stres hormonu, beklenenin tersine en çok bu grupta yükselmiş.
+Araştırmacılar, müzik stresi azaltıyor demek için erken olabileceğini yazmış.
 [EKRAN Thoma ve ark., 2013]
-Bu alandaki geniş bir derleme de kanıtın çoğu zaman zayıf ya da dolaylı olduğunu, ama bir ön destek sağladığını söylüyor.
+Bu konudaki araştırmaları toplayan geniş bir incelemeye göre de kanıtlar çoğu zaman zayıf ya da dolaylı. Ama yine de bir miktar destek sağlıyor.
 [EKRAN Chanda ve Levitin, 2013]
 
-En büyük boşluk ise başka bir yerde.
-Yoğun bir klasik parça çalmayı, sakin bir parça çalmakla ya da başka türlerle karşılaştıran bir deney bulamadım.
-Bu yüzden "en iyi yol" ifadesi videodaki kişinin kendi deneyimi olarak kalıyor. Bu deneyim değersiz değil, ama herkese yazılacak bir reçete olarak da sunulamaz.
+En büyük boşluk ise başka yerde.
+Zor bir klasik parça çalmayı, sakin bir parça çalmakla ya da başka türlerle karşılaştıran bir deney bulamadım.
+Bu yüzden "en iyi yol" lafı, videodaki kişinin kendi deneyimi olarak kalıyor. Bu deneyim değersiz değil, ama herkese aynı şekilde işe yarayacak bir reçete de sayılmaz.
 
 Bir tahminim var.
-Yoğun bir parçayı çalmak hem elleri hem dikkati tamamen meşgul ediyor. İnsanın içindeki gerginlik de müziğin gerginliğiyle eşleşiyor.
+Zor bir parçayı çalmak hem ellerinizi hem dikkatinizi tamamen meşgul ediyor. İçinizdeki gerginlik de müziğin gerginliğiyle buluşuyor.
 Bu test edilmiş bir şey değil.
 [UYGAR enstrüman çalıyorsan stresliyken ne çaldığını ve nasıl hissettirdiğini anlatan gerçek bir örnek. Çalmıyorsan stresliyken dinlediğin bir şeyi anlat. Hiçbiri yoksa satır silinir.]
 
-### Kapanış (09:35)
+### Kapanış (09:47)
 
-Toparlarsam.
-Klasik müziğin sıkıcı bulunduğunu gösteren sağlam bir veri yok. Salonlara az gidildiğini gösteren veri var.
-Klasik müziğin daha geniş bir duygu aralığı sunduğu ölçülmemiş.
-Müziğin stresi azalttığı sağlam bir bulgu. Hangi müziğin, hangi biçimde en iyi çalıştığı ise hâlâ açık bir soru.
-[HÜKÜM, Uygar. Videoya genel hükmün, bir ya da iki cümle.]
+Kısacası, klasik müziğin sıkıcı bulunduğunu gösteren sağlam bir veri yok. Salonlara az gidildiğini gösteren veri var.
+Klasik müziğin daha fazla duygu yaşattığı ölçülmemiş.
+Müziğin stresi azalttığı sağlam bir sonuç. Ama hangi müziğin, nasıl dinlenince en iyi işe yaradığı hâlâ belli değil.
+[HÜKÜM, Uygar. Videoya genel bakışın, bir ya da iki cümle.]
 
 Benim önerim şu.
 Klasik müziği bir salonda, smokinli bir orkestranın karşısında tanımak zorunda değilsiniz.
-Bu akşam kulaklığınızı takın ve uzun, çok bölümlü bir eseri baştan sona dinleyin. Telefonu da başka bir odaya bırakın.
-Bölümler arasında ruh halinin nasıl değiştiğine dikkat edin.
-Bunu küçük bir deney gibi görebilirsiniz. Kırk dakika boyunca tek bir şeye dikkat vermek çoğumuz için artık alışılmadık bir şey.
-İlk denemede sevmezseniz bir hafta sonra aynı eseri tekrar dinleyin. Tanıdık olmayan müzik ilk seferde yorucu gelebiliyor ve kulak açıklığı fikri de bununla uyumlu. Bunu ölçen bir çalışma görmedim, bu da benim tahminim.
+Bu akşam kulaklığınızı takın ve birkaç bölümden oluşan uzun bir eseri baştan sona dinleyin. Telefonu da başka bir odaya bırakın.
+Bölümler arasında modunuzun nasıl değiştiğine dikkat edin.
+Bunu küçük bir deney gibi düşünebilirsiniz. Kırk dakika boyunca tek bir şeye odaklanmak, çoğumuz için artık alışık olmadığımız bir şey.
+İlk seferde sevmezseniz bir hafta sonra aynı eseri bir daha dinleyin. Alışık olmadığımız müzik ilk seferde yorucu gelebiliyor. Bunu ölçen bir araştırma görmedim, bu da benim tahminim.
 
-Sıkıldıysanız bu da bir veri.
-Sıkılmadıysanız siz de o yüzde 37'ye katılmış olursunuz.
+Sıkıldıysanız, bu da bir sonuç.
+Sıkılmadıysanız, siz de o yüzde 37'ye katılmış olursunuz.
 
-Farklı düşünüyorsanız ya da sizin için işe yarayan bir eser varsa yorumlara yazın.
+Farklı düşünüyorsanız ya da size iyi gelen bir eser varsa yorumlara yazın.
 İzlediğiniz için teşekkürler. Kendinize iyi bakın.
 
 ---
@@ -184,21 +183,21 @@ Audit raporunda Video 3 doğrulama kaydı ve aşağıdaki açıklama kaynakças�
 Kaynaklar
 Bu videodaki bilgiler 11.12.2026 tarihinde kontrol edildi. Yayından sonra bazı bilgiler değişmiş olabilir. Zaman etiketleri tahminidir.
 
-[01:00] BPI, Deezer, Royal Philharmonic Orchestra. "The Classical Revival". 2020. https://www.bpi.co.uk/media/2518/the-classical-revival-2020_final.pdf (erişim 11.12.2026)
-[01:30] National Endowment for the Arts. 2022 Survey of Public Participation in the Arts, öne çıkanlar. https://www.arts.gov/impact/research/publications/arts-participation-patterns-2022-highlights-survey-public-participation-arts (erişim 11.12.2026)
-[01:50] Music Business Worldwide. Taylor Swift ile caz ve klasik müzik akışları karşılaştırması. https://www.musicbusinessworldwide.com/taylor-swifts-music-is-streamed-more-in-the-us-than-the-entire-jazz-and-classical-genres (erişim 11.12.2026)
-[02:45] APA Monitor. Rentfrow ve Gosling 2003 üzerine haber. Temmuz-Ağustos 2003. https://www.apa.org/monitor/julaug03/listen (erişim 11.12.2026)
-[02:45] Rentfrow, Goldberg, Levitin. 2011. https://pmc.ncbi.nlm.nih.gov/articles/PMC3138530 (erişim 11.12.2026)
-[03:30] Open-earedness hipotezi. British Journal of Music Education. https://www.cambridge.org/core/journals/british-journal-of-music-education/article/abs/openearedness-hypothesis-and-the-development-of-agerelated-aesthetic-reactions-to-music-in-elementary-school-children/7562E2D2A54AE86D07F25DAB28A0BB1B (erişim 11.12.2026)
-[04:40] Basın özeti. "Think pop music is basic? Even classical and jazz..." 2026. https://connectsci.au/news/news-parent/9259/Think-pop-music-is-basic-Even-classical-and-jazz (erişim 11.12.2026)
-[05:05] Zentner ve ark. 2008. DOI 10.1037/1528-3542.8.4.494. https://archive-ouverte.unige.ch/unige:97800 (erişim 11.12.2026)
-[05:25] Schellenberg ve von Scheve. 2012. https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergVonScheve2012.pdf (erişim 11.12.2026)
-[05:40] Interiano ve ark. Liste başarısı ve şarkıların duygusal özellikleri. 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC5990848 (erişim 11.12.2026)
-[05:50] Serrà ve ark. Scientific Reports 2, 521. 2012. https://arxiv.org/abs/1205.5651 (erişim 11.12.2026)
-[06:05] Mauch ve ark. Pop müziğin 1960 ile 2010 arasındaki evrimi. 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4453253 (erişim 11.12.2026)
-[07:25] de Witte ve ark. 2020. DOI 10.1080/17437199.2019.1627897. https://pubmed.ncbi.nlm.nih.gov/31167611/ (erişim 11.12.2026)
-[07:45] Saarikallio ve Erkkilä. Psychology of Music 35(1), 88-109. 2007. https://jyx.jyu.fi/handle/123456789/13403 (erişim 11.12.2026)
-[08:00] Hargreaves ve North. Müziğin gündelik hayattaki işlevleri üzerine yazı. 1999. Bağlantı yayından önce eklenecek.
-[08:35] Thoma ve ark. PLOS ONE. 2013. DOI 10.1371/journal.pone.0070156. https://pubmed.ncbi.nlm.nih.gov/23940541/ (erişim 11.12.2026)
-[08:50] Chanda ve Levitin. 2013. https://pubmed.ncbi.nlm.nih.gov/23541122/ (erişim 11.12.2026)
+[01:05] BPI, Deezer, Royal Philharmonic Orchestra. "The Classical Revival". 2020. https://www.bpi.co.uk/media/2518/the-classical-revival-2020_final.pdf (erişim 11.12.2026)
+[01:35] National Endowment for the Arts. 2022 Survey of Public Participation in the Arts, öne çıkanlar. https://www.arts.gov/impact/research/publications/arts-participation-patterns-2022-highlights-survey-public-participation-arts (erişim 11.12.2026)
+[01:55] Music Business Worldwide. Taylor Swift ile caz ve klasik müzik akışları karşılaştırması. https://www.musicbusinessworldwide.com/taylor-swifts-music-is-streamed-more-in-the-us-than-the-entire-jazz-and-classical-genres (erişim 11.12.2026)
+[02:55] APA Monitor. Rentfrow ve Gosling 2003 üzerine haber. Temmuz-Ağustos 2003. https://www.apa.org/monitor/julaug03/listen (erişim 11.12.2026)
+[02:55] Rentfrow, Goldberg, Levitin. 2011. https://pmc.ncbi.nlm.nih.gov/articles/PMC3138530 (erişim 11.12.2026)
+[03:40] Open-earedness hipotezi. British Journal of Music Education. https://www.cambridge.org/core/journals/british-journal-of-music-education/article/abs/openearedness-hypothesis-and-the-development-of-agerelated-aesthetic-reactions-to-music-in-elementary-school-children/7562E2D2A54AE86D07F25DAB28A0BB1B (erişim 11.12.2026)
+[04:50] Basın özeti. "Think pop music is basic? Even classical and jazz..." 2026. https://connectsci.au/news/news-parent/9259/Think-pop-music-is-basic-Even-classical-and-jazz (erişim 11.12.2026)
+[05:15] Zentner ve ark. 2008. DOI 10.1037/1528-3542.8.4.494. https://archive-ouverte.unige.ch/unige:97800 (erişim 11.12.2026)
+[05:35] Schellenberg ve von Scheve. 2012. https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergVonScheve2012.pdf (erişim 11.12.2026)
+[05:50] Interiano ve ark. Liste başarısı ve şarkıların duygusal özellikleri. 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC5990848 (erişim 11.12.2026)
+[06:00] Serrà ve ark. Scientific Reports 2, 521. 2012. https://arxiv.org/abs/1205.5651 (erişim 11.12.2026)
+[06:15] Mauch ve ark. Pop müziğin 1960 ile 2010 arasındaki evrimi. 2015. https://pmc.ncbi.nlm.nih.gov/articles/PMC4453253 (erişim 11.12.2026)
+[07:30] de Witte ve ark. 2020. DOI 10.1080/17437199.2019.1627897. https://pubmed.ncbi.nlm.nih.gov/31167611/ (erişim 11.12.2026)
+[07:55] Saarikallio ve Erkkilä. Psychology of Music 35(1), 88-109. 2007. https://jyx.jyu.fi/handle/123456789/13403 (erişim 11.12.2026)
+[08:15] Hargreaves ve North. Müziğin gündelik hayattaki işlevleri üzerine yazı. 1999. Bağlantı yayından önce eklenecek.
+[08:50] Thoma ve ark. PLOS ONE. 2013. DOI 10.1371/journal.pone.0070156. https://pubmed.ncbi.nlm.nih.gov/23940541/ (erişim 11.12.2026)
+[09:00] Chanda ve Levitin. 2013. https://pubmed.ncbi.nlm.nih.gov/23541122/ (erişim 11.12.2026)
 ```

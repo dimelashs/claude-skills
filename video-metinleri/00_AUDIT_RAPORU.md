@@ -194,18 +194,19 @@ Kurallar kullanıcı tercihleri, Araştırma Kılavuzu 11, Humanizer house style
 
 | Kontrol | V1 | V2 | V3 | V4 | V5 |
 |---|---|---|---|---|---|
-| Konuşulan metin, kelime (sürüm 2) | 1.268 | 1.275 | 1.219 | 1.197 | 1.247 |
-| Tahmini süre, dakikada 110 ile 130 kelime | 9,8 ile 11,5 | 9,8 ile 11,6 | 9,4 ile 11,1 | 9,2 ile 10,9 | 9,6 ile 11,3 |
+| Konuşulan metin, kelime (sürüm 3) | 1.269 | 1.317 | 1.234 | 1.245 | 1.255 |
+| Tahmini süre, dakikada 110 ile 130 kelime | 9,8 ile 11,5 | 10,1 ile 12,0 | 9,5 ile 11,2 | 9,6 ile 11,3 | 9,7 ile 11,4 |
 | Uygar'ın dolduracağı satır ([HÜKÜM] ve [UYGAR]) | 5 | 6 | 6 | 4 | 1 |
 | Konuşmada geçen yazar ya da dergi adı | 0 | 0 | 0 | 0 | 0 |
-| 25 kelimeyi aşan cümle | 0 | 0 | 0 | 2 | 0 |
+| Ortalama cümle uzunluğu, kelime | 8,2 | 9,2 | 9,0 | 9,3 | 8,8 |
+| 20 kelimeyi aşan cümle | 0 | 0 | 0 | 1 | 0 |
 | Uzun tire | 0 | 0 | 0 | 0 | 0 |
 | Kısa tire (noktalama olarak) | 0 | 0 | 0 | 0 | 0 |
 | Cümle içi iki nokta | 0 | 0 | 0 | 0 (yalnızca albüm adında) | 0 |
 | Soru işareti | 0 | 0 | 0 | 0 | 0 (yalnızca kitap adında) |
 | Retorik soru cevap, "hayal edin" açılışı | Yok | Yok | Yok | Yok | Yok |
 
-Süre tahmini Türkçe anlatım için dakikada 110 ile 130 kelime varsayımıyla yapıldı. Sürüm 2'de akademik ayrıntı çıkarıldığı için yazılı metin 1.200 ile 1.275 kelimeye indi. Uygar'ın dolduracağı satırlar, görsel aralar ve vurgu duraklarıyla birlikte metinlerin 10 ile 13 dakika arasına düşmesi beklenir. V4 ve V5 aralığın alt ucunda kalıyor.
+Süre tahmini Türkçe anlatım için dakikada 110 ile 130 kelime varsayımıyla yapıldı. Sürüm 2 ve 3'te akademik ayrıntı çıkarıldığı için yazılı metin 1.235 ile 1.320 kelime arasında kaldı. Uygar'ın dolduracağı satırlar, görsel aralar ve vurgu duraklarıyla birlikte metinlerin 10 ile 13 dakika arasına düşmesi beklenir. V4 ve V5 aralığın alt ucunda kalıyor.
 
 ### Kalan üslup notları
 
@@ -270,3 +271,32 @@ Sürüm 2'ye yeni olgu eklenmedi. Eklenen paragraflar ya bu raporun 4. bölümü
 | V5, Bellino kararı | "Ciddi fiziksel yaralanma riski" unsuru | Yasanın aradığı unsurlar | Genelleme, kaynakla çelişmiyor |
 
 Konuşmadan çıkan ama hâlâ tek kaynağa dayanan bilgilerde kaynak adı konuşmada korunuyor ("Grammy'nin kendi sitesine göre", "Spotify'ın kendi açıklamasına göre", "Wikipedia'nın ifadesi"). Video 5'te dava bilgilerinin hepsi "haberlere göre", "iddia ediyor" ve "reddediyor" diliyle kaldı ve her paragrafın ekran kaynağı var.
+
+## 9. Sürüm 3 sadeleştirmesi (11.12.2026)
+
+Kullanıcı geri bildirimi, metnin daha basit ve günlük konuşma gibi olması gerektiğiydi. Revizyon content-skills paketindeki `dumbify` hamleleriyle yapıldı (hedef, gövde için yaklaşık 8. sınıf okuma düzeyi).
+
+### Yapılan değişiklikler
+
+| Değişiklik | Örnek |
+|---|---|
+| Terimler günlük kelimeyle değiştirildi ya da bir cümleyle açıklandı | "uzamsal akıl yürütme testleri" yerine "kafada şekil döndürme gibi testler", "literatür taraması" yerine "bu konudaki araştırmaları toplayan bir rapor", "katalog müzik" yerine "eski şarkılar, yani on sekiz aydan eski", "künye" ilk geçtiği yerde tanımlandı, "retina" ve "minör ton" açıklandı |
+| Yazı dili kalıpları konuşma diline çevrildi | "bulgu" yerine "sonuç", "ilişki" yerine "iki şeyin birlikte görülmesi", "akış platformları" yerine "Spotify gibi uygulamalar", "detone" yerine "falsolu" |
+| İç içe yan cümleler bölündü | Ortalama cümle uzunluğu her videoda yaklaşık yarım ile bir kelime kısaldı. 20 kelimeyi aşan cümle sayısı videolarda 0 ile 1 arasında |
+| Sayımlar konuşma diline çevrildi | "Birincisi, ikincisi" yerine "Bir, iki, üç" |
+| İngilizce adlar ilk geçtiği yerde açıklandı | "Little Stevie Wonder, yani Küçük Stevie Wonder", "Rock and Roll Hall of Fame, yani rock müziğin onur listesi", "iptal edildi, yani herkesin ondan yüz çevirdiği" |
+
+### Doğruluk kontrolü
+
+Sürüm 3'e yeni olgu eklenmedi. Sadeleştirme sırasında anlamı kayabilecek yerler kaynak kaydıyla yeniden karşılaştırıldı ve aşağıdakiler düzeltildi.
+
+| Yer | Taslaktaki ifade | Sorun | Son hal |
+|---|---|---|---|
+| V2, Metroplex | "Atkins'in kurduğu plak şirketi" | Kurucu bilgisi doğrulama kaydında yok | "Metroplex plak şirketi" |
+| V3, Chanda ve Levitin | "umut verdiğini" | Kaynaktaki "ön destek" ifadesinden güçlü | "bir miktar destek sağlıyor" |
+| V4, Elton John konseri | "tek bir şarkılık çıkış" | Şarkı sayısı kayıtta yok | "tek seferlik bir sahneye çıkış" |
+| V4, Chicago konseri | "dünya liderlerine kızgınlığı" | Kaynakta "hayal kırıklığı" | Kaynaktaki ifade |
+| V5, açılış | "suçlu olduğuna" | Dava hukuk davası, ceza davası değil | "sorumlu olduğuna" |
+| V5, dilekçe | İddialar düz cümleyle sıralanıyordu | Her cümle iddia diliyle kurulmalı | Her cümle "iddia ediyor" ile bitiyor |
+
+Video 5'te zamanaşımı, vasilik ve "iptal edildi" ifadeleri günlük dille açıklandı. Hukuki çerçeve ("iddia ediyor", "reddediyor", "haberlere göre", "mahkeme karar vermedi") korundu.
